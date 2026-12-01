@@ -22,7 +22,7 @@ jobs:
       run: make -C ./tests/ build
 
     - name: Upload test exe file
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: test-exe
         path: tests/test64.exe
@@ -44,7 +44,7 @@ jobs:
         submodules: true
 
     - name: Download test exe file
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v8
       with:
         name: test-exe
         path: tests
