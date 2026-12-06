@@ -40,8 +40,7 @@ def extract_strings(pe_file: BufferedReader) -> list[ExtractedStringInfo]:
         addresses=map(operator.itemgetter(0), strings),
     )
 
-    filtered = filter(lambda x: x[0] in cross_references, strings)
-    return sorted(filtered, key=lambda s: min(cross_references[s.address]))
+    return [string for string in strings if string.address in cross_references]
 
 
 @dataclass
