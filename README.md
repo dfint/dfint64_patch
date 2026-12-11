@@ -3,6 +3,9 @@
 [![Test](https://github.com/dfint/dfint64_patch/actions/workflows/test.yml/badge.svg)](https://github.com/dfint/dfint64_patch/actions/workflows/test.yml)
 [![Coverage Status](https://coveralls.io/repos/github/dfint/dfint64_patch/badge.svg)](https://coveralls.io/github/dfint/dfint64_patch)
 
+> [!IMPORTANT] 
+> Abandoned in favour of https://github.com/dfint/df-translation-library
+
 Text patcher for x64 bit version of the Dwarf Fortress game (work in progress).
 
 You need python 3.10+ and poetry installed (`pip3 install poetry` or `pip install poetry`). Then run `poetry install` from the command line: it will create a virtual environment in the project's directory and install all the requirements into it.
